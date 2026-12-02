@@ -88,7 +88,7 @@ Navigating complex regulatory environments is central to architecting enterprise
 > Architected a collaborative multi-agent platform for enterprise intelligence, unifying Sales, Service, and Finance domains across EMEA and APAC operations. Orchestrates specialized agents (SQL Planner, Executioner, Data Critic, and Visualizer) using LangGraph, Google ADK, and PydanticAI with zero SQL-injection risk, persistent memory, and audit-ready traceability.
 
 ### <img src="assets/icons/initiative-mcp-gateway.svg" width="20" height="20" align="absmiddle" /> Enterprise MCP Gateway & Multi-Jurisdictional AI Governance Plane
-> **Secure Control Plane for Autonomous Agents** • [`mcp-masterclass`](https://github.com/FirdowsRahaman/mcp-masterclass)  
+> **Secure Control Plane for Autonomous Agents** • [`production-mcp-servers`](https://github.com/FirdowsRahaman/production-mcp-servers)  
 > Designed an enterprise-grade secure control plane for agent-tool interactions, implementing role-based access control (RBAC), Model Context Protocol (MCP) policy enforcement, transaction telemetry, and guardrails to prevent agent hallucination, data leakage, and regulatory non-compliance across EMEA, APAC, and US operations (aligned with EU AI Act Art. 14 & 15).
 
 ### <img src="assets/icons/security.svg" width="20" height="20" align="absmiddle" /> Sovereign AI Gateway & EU AI Act Compliance Plane
@@ -100,11 +100,11 @@ Navigating complex regulatory environments is central to architecting enterprise
 > A comprehensive, 104-page exploration of artificial intelligence’s greatest paradigm shift: moving from passive tools that wait for instructions to proactive, autonomous teammates that orchestrate complex goals.
 
 ### <img src="assets/icons/initiative-vault.svg" width="20" height="20" align="absmiddle" /> The Ultimate Collection
-> **Curated Directory of 110+ Dev Tools & Agent Skills** • [`the-ultimate-collection`](https://github.com/FirdowsRahaman/the-ultimate-collection)  
+> **Curated Directory of 110+ Dev Tools & Agent Skills** • [`awesome-ai-devtools`](https://github.com/FirdowsRahaman/awesome-ai-devtools)  
 > Universal directory indexing standout open-source repositories, developer utilities, autonomous agents, and self-hosted tools across modern engineering domains.
 
 ### <img src="assets/icons/initiative-ivf.svg" width="20" height="20" align="absmiddle" /> Clinical IVF Embryo Assessment & Reproductive AI Platform
-> **Computer Vision, Time-Lapse Embryo Kinetics & Clinical Genetics** • [`clinical-ivf-morphokinetics-ai`](https://github.com/FirdowsRahaman/clinical-ivf-morphokinetics-ai)  
+> **Computer Vision, Time-Lapse Embryo Kinetics & Clinical Genetics** • [`clinical-ivf-embryo-grading-ai`](https://github.com/FirdowsRahaman/clinical-ivf-embryo-grading-ai)  
 > Architected high-precision computer vision and deep learning pipelines for non-invasive blastocyst grading, embryo morphokinetic developmental tracking, and viability scoring for IVF clinics. Built on HIPAA- and GDPR Art. 9-compliant cloud infrastructure, integrating automated PHI de-identification and diagnostic traceability aligned with EU AI Act High-Risk medical software standards.
 
 ---
